@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <title>Webville Puzzles - Game Collection</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+    
+    .container {
+      text-align: center;
+      max-width: 1000px;
+      width: 100%;
+    }
+    
+    h1 {
+      color: white;
+      font-size: 3em;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+    
+    .subtitle {
+      color: #f0f0f0;
+      font-size: 1.2em;
+      margin-bottom: 50px;
+    }
+    
+    .games-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+    
+    .game-card {
+      background: white;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+    
+    .game-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+    }
+    
+    .game-icon {
+      font-size: 4em;
+      margin-bottom: 20px;
+    }
+    
+    .game-title {
+      font-size: 1.8em;
+      color: #333;
+      margin-bottom: 15px;
+      font-weight: bold;
+    }
+    
+    .game-description {
+      color: #666;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+    
+    .play-button {
+      display: inline-block;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 12px 30px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: opacity 0.3s ease;
+    }
+    
+    .play-button:hover {
+      opacity: 0.9;
+    }
+    
+    footer {
+      margin-top: 50px;
+      color: white;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎮 Webville Puzzles</h1>
+    <p class="subtitle">Choose your challenge and test your skills!</p>
+    
+    <div class="games-grid">
+      <a href="woggle-puzzle.html" class="game-card">
+        <div class="game-icon">📝</div>
+        <h2 class="game-title">Woggle Word Puzzle</h2>
+        <p class="game-description">
+          Create words from random letter tiles! Click tiles to form words, submit them to earn points. 
+          Challenge yourself to find the longest and most creative words possible.
+        </p>
+        <span class="play-button">Play Now →</span>
+      </a>
+      
+      <a href="number-game/fifteen-puzzle.html" class="game-card">
+        <div class="game-icon">🔢</div>
+        <h2 class="game-title">Fifteen Puzzle</h2>
+        <p class="game-description">
+          Slide the numbered tiles into the correct order! Click tiles adjacent to the empty space 
+          to swap them. Arrange all 15 tiles in numerical order to win.
+        </p>
+        <span class="play-button">Play Now →</span>
+      </a>
+    </div>
+    
+  </div>
+</body>
+</html>
+
